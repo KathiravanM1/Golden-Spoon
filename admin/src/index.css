@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --font-admin: "DM Sans", sans-serif;
+  --font-admin-display: "Playfair Display", serif;
+}
